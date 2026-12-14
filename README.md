@@ -1,4 +1,4 @@
-# Data Engineering Zoomcamp 2026
+# Data Engineering Zoomcamp 2022
 
 Practice repo for the [DataTalksClub DE Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp).
 
