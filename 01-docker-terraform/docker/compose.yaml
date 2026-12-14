@@ -1,0 +1,13 @@
+name: pg
+services:
+  pg:
+    image: postgres:16
+    container_name: pg-zoomcamp
+    env_file: .env
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ~/zoomcamp/data:/data:ro
+volumes:
+  pg_data:
